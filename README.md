@@ -39,12 +39,15 @@ demodulation.
  If any Error, correct it in code and execute again 
  Verify the generated waveform using Tabulation and Model Waveform 
 # TABULATION 
-
+![Tabulation](tabulation.jpg)
 
 # CALCULATION 
-
+![Calculation](calculation.jpg)
 
 # MODEL GRAPH 
+![Model Graph](model-graph.jpg)
 
 
 # RESULT
+
+![Result](result.jpg)
